@@ -1,0 +1,84 @@
+{
+  "history": [
+    {
+      "date": "2026-10-01 07:03",
+      "key": "GE3 / Lesson 1 Part 1 Introduction to Globalization",
+      "mode": "Multiple choice",
+      "points": 25.0,
+      "total": 25,
+      "percent": 100.0,
+      "streak": 25,
+      "seconds": 621
+    },
+    {
+      "date": "2026-10-01 07:17",
+      "key": "GE3 / Lesson 1 Part 1 Introduction to Globalization",
+      "mode": "Type the answer",
+      "points": 11.0,
+      "total": 25,
+      "percent": 44.0,
+      "streak": 2,
+      "seconds": 716
+    },
+    {
+      "date": "2026-10-01 14:45",
+      "key": "GE3 / All modules",
+      "mode": "Type the answer",
+      "points": 4.0,
+      "total": 5,
+      "percent": 80.0,
+      "streak": 4,
+      "seconds": 180
+    },
+    {
+      "date": "2026-10-01 15:22",
+      "key": "GE3 / Lesson 2 Part 3 A World of Regions",
+      "mode": "Type the answer",
+      "points": 7.0,
+      "total": 22,
+      "percent": 31.8,
+      "streak": 4,
+      "seconds": 570
+    },
+    {
+      "date": "2026-10-04 13:03",
+      "key": "GE3 / All modules",
+      "mode": "Multiple choice",
+      "points": 3.0,
+      "total": 7,
+      "percent": 42.9,
+      "streak": 3,
+      "seconds": 63
+    },
+    {
+      "date": "2026-10-07 12:25",
+      "key": "Pathfit / All modules",
+      "mode": "Multiple choice",
+      "points": 1.0,
+      "total": 1,
+      "percent": 100.0,
+      "streak": 1,
+      "seconds": 20
+    },
+    {
+      "date": "2026-10-07 12:42",
+      "key": "Pathfit / All modules",
+      "mode": "Flashcards",
+      "points": 2.0,
+      "total": 3,
+      "percent": 66.7,
+      "streak": 2,
+      "seconds": 53
+    },
+    {
+      "date": "2026-10-08 06:26",
+      "key": "Pathfit / Module 1 History Equipment Facilities",
+      "mode": "Type the answer",
+      "points": 19.0,
+      "total": 43,
+      "percent": 44.2,
+      "streak": 4,
+      "seconds": 584
+    }
+  ]
+}
